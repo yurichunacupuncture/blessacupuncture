@@ -77,7 +77,7 @@
       width: 100%;
       max-width: 1520px;
       margin: 0 auto;
-      padding: 0 36px;
+      padding: 0 48px;
     }
 
     /* Tall Top Header with Bless Acupuncture */
@@ -94,16 +94,18 @@
     .nav-inner {
       display: flex;
       align-items: center;
-      justify-content: space-between;
+      justify-content: center;
+      flex-wrap: wrap;
       min-height: 98px;
-      padding: 12px 0;
-      gap: 20px;
+      padding: 14px 24px;
+      gap: 48px;
     }
 
     .brand {
       display: flex;
       align-items: center;
       gap: 14px;
+      margin-right: 12px;
     }
 
     .brand-mark {
@@ -145,7 +147,8 @@
     nav {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 32px;
+      margin: 0 12px;
     }
 
     nav a {
@@ -161,7 +164,7 @@
       color: var(--orange-main);
     }
 
-    /* Taller EN / 한 Toggle */
+    /* Taller EN / 한 Toggle with comfortable spacing */
     .lang-toggle {
       display: inline-flex;
       align-items: stretch;
@@ -171,6 +174,7 @@
       padding: 4px;
       height: 46px;
       gap: 4px;
+      margin-left: 16px;
     }
 
     .lang-btn {
@@ -691,6 +695,9 @@
       .contact-grid {
         grid-template-columns: repeat(2, 1fr);
       }
+      .nav-inner {
+        gap: 24px;
+      }
     }
 
     @media (max-width: 780px) {
@@ -699,6 +706,15 @@
       }
       .nav-inner {
         min-height: 88px;
+        justify-content: space-between;
+        padding: 12px 16px;
+        gap: 16px;
+      }
+      .brand {
+        margin-right: 0;
+      }
+      .lang-toggle {
+        margin-left: 0;
       }
       .hero {
         padding: 76px 0 82px;
@@ -860,7 +876,7 @@
       <div class="doc-grid">
         <article class="doc-card">
           <div class="doc-photo">
-            <img src="images/HyeEunKwon.jpeg" alt="Hye Eun Kwon, L.Ac." />
+            <img src="images/HyeEunKown.JPEG" alt="Hye Eun Kwon, L.Ac." />
           </div>
           <div class="doc-info">
             <span class="doc-role">California L.Ac. • English &amp; 한국어</span>
